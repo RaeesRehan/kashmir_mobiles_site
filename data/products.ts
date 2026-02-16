@@ -1,0 +1,16 @@
+export const products = [
+  { id: 1, title: "Apple Cable", price: "Rs 600", image: "/images/Cable.png", category: "Accessories", images: ["/images/Cable.png", "/images/Apple-Adapter.png"], badge: "New", description: "This is a description of the product." },
+  { id: 2, title: "APPLE CHARGER", price: "Rs 5500", image: "/images/APPLE-ADAPTER.png", category: "Accessories", images: ["/images/APPLE-ADAPTER.png", "/images/APPLE-ADAPTER.png"], badge: "New", description: "This is a description of the product." },
+  { id: 3, title: "Airbuds", price: "Rs 1500", image: "/images/Kashmir-Mobile.jpeg", category: "Deals", images: ["/images/Apple-charger.png", "/images/Apple-charger.png"], badge: "Sale", description: "This is a description of the product." },
+  { id: 4, title: "Apple Hand Free", price: "Rs 1500", image: "/images/apple-hand-free.png", images: ["/images/apple-hand-free.png", "/images/apple-hand-free.png"], badge: "New", category: "Accessories", description: "This is a description of the product." },
+  { id: 5, title: "Laxa Smart Watch", price: "Rs 2500", image: "/images/laxa-watch-CPY.png", category: "Accessories", images: ["/images/Apple-case.png", "/images/Apple-case.png"], badge: "New", description: "This is a description of the product." },
+  { id: 6, title: "Samsung Charger", price: "Rs 1000", image: "/images/Samsung-charger.png", category: "Accessories", images: ["/images/Samsung-charger.png", "/images/Samsung-charger.png"], badge: "New", description: "This is a description of the product." },
+  { id: 7, title: "UV Screen Protector", price: "Rs 500", image: "/images/UV-screen-protector.png", category: "Accessories", images: ["/images/UV-screen-protector.png", "/images/UV-screen-protector.png"], badge: "Discount", description: "This is a description of the product." },
+  { id: 8, title: "Shoz Wireless Microphone", price: "Rs 1500", image: "/images/shoz-wireless-microphone.png", category: "Accessories", images: ["/images/shoz-wireless-microphone.png", "/images/shoz-wireless-microphone.png"], badge: "New", description: "This is a description of the product." },
+  { id: 9, title: "Smart Watch Ultra 2", price: "Rs 1800", image: "/images/SMART-WATCH-ULTRA-2.png", category: "Accessories", images: ["/images/SMART-WATCH-ULTRA-2.png", "/images/SMART-WATCH-ULTRA-2.png"], badge: "New", description: "This is a description of the product." },
+  { id: 10, title: "Smart Watch GT 7", price: "Rs 2000", image: "/images/smart-watch-ultra-7.png", category: "Accessories", images: ["/images/smart-watch-ultra-7.png", "/images/smart-watch-ultra-7.png"], badge: "New", description: "This is a description of the product." },
+  { id: 11, title: "Sound Master MP3 Player", price: "Rs 300", image: "/images/sound-master-mp3-player.png", category: "Accessories", images: ["/images/sound-master-mp3-player.png", "/images/sound-master-mp3-player.png"], badge: "New", description: "This is a description of the product." },
+  { id: 12, title: "Villaon Smart Phone", price: "Rs 1000", image: "/images/VILLAON-SMART-PHONE.png", category: "Phone", images: ["/images/VILLAON-SMART-PHONE.png", "/images/VILLAON-SMART-PHONE.png"], badge: "New", description: "This is a description of the product." },
+
+
+];
